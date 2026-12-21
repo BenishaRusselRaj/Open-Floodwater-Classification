@@ -19,7 +19,7 @@ The floods started on July 19, 2026 and reached its peak on 27-28 July.
 Three dates were chosen: July 20, 25 and 28
 
 ## Based on
-Based on the remote sensing methodology section of the study titled "A critical review of flood risk assessment in Kerala Post-2018: Methodological approaches, gaps, and future directions"
+Based on the remote sensing methodology section of the study titled "A critical review of flood risk assessment in Kerala Post-2018: Methodological approaches, gaps, and future directions" by Amrie Singh, Vijay Sreeparvathy, Sengupta Debdut, Maria Pregnolato, Nigel Wright, Journal of Hydrology: Regional Studies, Volume 58, 2025, 102262, ISSN 2214-5818, https://doi.org/10.1016/j.ejrh.2025.102262.
 
-## Author(s)
+## Author
 Benisha R.
