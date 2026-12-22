@@ -26,7 +26,11 @@ Three flood Inundation maps made using the different classification techniques.
 Methodology selected is based on the remote sensing methodology section of the study titled "A critical review of flood risk assessment in Kerala Post-2018: Methodological approaches, gaps, and future directions" by Amrie Singh, Vijay Sreeparvathy, Sengupta Debdut, Maria Pregnolato, Nigel Wright, Journal of Hydrology: Regional Studies, Volume 58, 2025, 102262, ISSN 2214-5818, https://doi.org/10.1016/j.ejrh.2025.102262.
 
 ## Reference
-[1] Nath, A. J., Ghosh, S., Kour, S., Chowdhury, A., Sarkar, U., Hazarika, A., Nath, A. and Paul, A. (2026). Assam floods: A comprehensive situation assessment and roadmap for resilient recovery. Assam University, Silchar, India.
+1. Nath, A. J., Ghosh, S., Kour, S., Chowdhury, A., Sarkar, U., Hazarika, A., Nath, A. and Paul, A. (2026). Assam floods: A comprehensive situation assessment and roadmap for resilient recovery. Assam University, Silchar, India.
+2. Assam 2026, ISRO BHUVAN Disaster Resources, https://bhuvan-app1.nrsc.gov.in/disaster/disaster.php?id=flood
+3. "Flood Mapping using Sentinel-1 SAR data in Google Earth engine", Youtube Video by OpenGeo Lab, Link: https://www.youtube.com/watch?v=1XYmw2DtfLM
+
+
 
 ## Contributor(s)
 Benisha R.
