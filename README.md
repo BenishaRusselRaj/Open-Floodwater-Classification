@@ -17,7 +17,7 @@ The main districts affected were Golaghat, Jorhat, Majuli, Sivasagar and Charaid
 The floods started on July 19, 2026 and reached its peak on 27-28 July.
 
 ## Detailed Procedure
-*** [Tl;DR] Refer methodology and skip to output section ***
+*[Tl;DR] Refer methodology and skip to output section*
 
 
 ## Output
