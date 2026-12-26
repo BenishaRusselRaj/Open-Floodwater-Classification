@@ -29,8 +29,6 @@ Methodology selected is based on the remote sensing methodology section of the s
 ## Reference
 1. Nath, A. J., Ghosh, S., Kour, S., Chowdhury, A., Sarkar, U., Hazarika, A., Nath, A. and Paul, A. (2026). Assam floods: A comprehensive situation assessment and roadmap for resilient recovery. Assam University, Silchar, India.
 2. Assam 2026, ISRO BHUVAN Disaster Resources, https://bhuvan-app1.nrsc.gov.in/disaster/disaster.php?id=flood
-3. "Flood Mapping using Sentinel-1 SAR data in Google Earth engine", Youtube Video by OpenGeo Lab, Link: https://www.youtube.com/watch?v=1XYmw2DtfLM
-
 
 
 ## Contributor(s)
