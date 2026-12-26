@@ -5,7 +5,7 @@ To classify open floodwater area.
 1. Synthetic Aperture Radar (SAR) imagery collected from Sentinel - 1 GRD
 2. Speckle filtering performed using Lee filter
 3. Flood area classified using Otsu thresholding and a fuzzy filter (Fuzzy C-Means)
-4. Comparison of results of the three methods
+4. Comparison of results of the two methods
 5. Validation against ISRO flash flood assets and Assam University study for Assam Floods 2026
 
 ## Area Selection
