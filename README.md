@@ -13,7 +13,7 @@ To classify open floodwater area.
 
 ## Area Selection
 Recent flash flood events of India were considered.  
-Most prominent and recent one was the Assam Flash floods, along the Brahmaputra river basin, of 2026. It also had extensive post-flood study done by ISRO and also the Assam University, which would be valuable in validating the results. Hence, this event was chosen.  
+Most prominent and recent one was the Assam Flash floods, along the Brahmaputra river basin, of 2026. It also had extensive post-flood study done by ISRO and also the Assam University, which would be valuable in understanding the event. Hence, this event was chosen.  
 The main districts affected were Golaghat, Jorhat, Majuli, Sivasagar and Charaideo.
 
 ## Temporal Range
@@ -21,15 +21,15 @@ The floods started on July 19, 2026 and reached its peak on 27-28 July.
 Sentinel - 1 has data for two dates in that range. July 27 was chosen as it corresponds to the peak flooding period.
 
 ## Link to Google Earth Engine Code/App
-Code: https://code.earthengine.google.com/e3abed66d0d200ffff640d3569b81f83 <br>
-App: https://magnetic-abode-464605-g1.projects.earthengine.app/view/assam-flood-2026
+Code: https://code.earthengine.google.com/e3abed66d0d200ffff640d3569b81f83
 
 ## Output
 Three flood Inundation maps made using the different classification techniques.
 
 ## Personal Inferences from this project
-1. The bands 'VV' and 'VH' are generally used interchangeably in all classification methods. Otsu thresholding uses 'VV'band. (?)
-2. <>
+1. SAR imagery is used because <>
+2. The bands 'VV' and 'VH' are generally used interchangeably in all classification methods. Otsu thresholding uses 'VV'band. (?)
+3. <>
 
 ## Future Direction
 1. Plan to include Fuzzy C-Means method and comparing the performances.
