@@ -25,9 +25,12 @@ Sentinel - 1 has data for two dates in that range. July 27 was chosen as it corr
 Three flood Inundation maps made using the different classification techniques.
 
 ## Inferences from this project
-1. The bands 'VV' and 'VH' are generally used interchangeably in all classification methods. Otsu thresholding uses 'VV'band.
+1. The bands 'VV' and 'VH' are generally used interchangeably in all classification methods. Otsu thresholding uses 'VV'band. (?)
 2. <>
 
+## Future Direction
+1. Plan to include Fuzzy C-Means method and comparing the performances.
+2. <>
 
 ## Based on
 Methodology selected is based on the remote sensing methodology section of the study titled "A critical review of flood risk assessment in Kerala Post-2018: Methodological approaches, gaps, and future directions" by Amrie Singh, Vijay Sreeparvathy, Sengupta Debdut, Maria Pregnolato, Nigel Wright, Journal of Hydrology: Regional Studies, Volume 58, 2025, 102262, ISSN 2214-5818, https://doi.org/10.1016/j.ejrh.2025.102262.
