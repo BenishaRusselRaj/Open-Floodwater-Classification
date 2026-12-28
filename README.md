@@ -4,9 +4,8 @@ To classify open floodwater area.
 ## Methodology
 1. Synthetic Aperture Radar (SAR) imagery collected from Sentinel - 1 GRD
 2. Speckle filtering performed using Lee filter
-3. Flood area classified using Otsu thresholding and a fuzzy filter (Fuzzy C-Means)
-4. Comparison of results of the two methods
-5. Validation against ISRO flash flood assets and Assam University study for Assam Floods 2026
+3. Flood area classified using Simple thresholding and Otsu thresholding
+4. Computation of flooded area
 
 ## Input
 1. Sentinel - 1 GRD imagery
@@ -20,6 +19,10 @@ The main districts affected were Golaghat, Jorhat, Majuli, Sivasagar and Charaid
 ## Temporal Range
 The floods started on July 19, 2026 and reached its peak on 27-28 July.
 Sentinel - 1 has data for two dates in that range. July 27 was chosen as it corresponds to the peak flooding period.
+
+## Link to Google Earth Engine Code/App
+Code: https://code.earthengine.google.com/e3abed66d0d200ffff640d3569b81f83 
+App: https://magnetic-abode-464605-g1.projects.earthengine.app/view/assam-flood-2026
 
 ## Output
 Three flood Inundation maps made using the different classification techniques.
