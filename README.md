@@ -8,6 +8,10 @@ To classify open floodwater area.
 4. Comparison of results of the two methods
 5. Validation against ISRO flash flood assets and Assam University study for Assam Floods 2026
 
+## Input
+1. Sentinel - 1 GRD imagery
+2. Indian Administrative borders shapefile for Assam
+
 ## Area Selection
 Recent flash flood events of India were considered.
 Most prominent and recent one was the Assam Flash floods, along the Brahmaputra river basin, of 2026. It also had extensive post-flood study done by ISRO and also the Assam University, which would be valuable in validating the results. Hence, this event was chosen.
