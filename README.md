@@ -12,8 +12,8 @@ To classify open floodwater area.
 2. Indian Administrative borders shapefile for Assam
 
 ## Area Selection
-Recent flash flood events of India were considered. \n
-Most prominent and recent one was the Assam Flash floods, along the Brahmaputra river basin, of 2026. It also had extensive post-flood study done by ISRO and also the Assam University, which would be valuable in validating the results. Hence, this event was chosen. \n
+Recent flash flood events of India were considered.  
+Most prominent and recent one was the Assam Flash floods, along the Brahmaputra river basin, of 2026. It also had extensive post-flood study done by ISRO and also the Assam University, which would be valuable in validating the results. Hence, this event was chosen.  
 The main districts affected were Golaghat, Jorhat, Majuli, Sivasagar and Charaideo.
 
 ## Temporal Range
@@ -21,7 +21,7 @@ The floods started on July 19, 2026 and reached its peak on 27-28 July. \n
 Sentinel - 1 has data for two dates in that range. July 27 was chosen as it corresponds to the peak flooding period.
 
 ## Link to Google Earth Engine Code/App
-Code: https://code.earthengine.google.com/e3abed66d0d200ffff640d3569b81f83 \n
+Code: https://code.earthengine.google.com/e3abed66d0d200ffff640d3569b81f83 <br>
 App: https://magnetic-abode-464605-g1.projects.earthengine.app/view/assam-flood-2026
 
 ## Output
