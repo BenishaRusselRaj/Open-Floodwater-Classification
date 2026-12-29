@@ -14,14 +14,14 @@ To classify open floodwater area.
 ## Area Selection
 Recent flash flood events of India were considered.  
 Most prominent and recent one was the Assam Flash floods, along the Brahmaputra river basin, of 2026. It also had extensive post-flood study done by ISRO and also the Assam University, which would be valuable in understanding the event. Hence, this event was chosen.  
-The main districts affected were Golaghat, Jorhat, Majuli, Sivasagar and Charaideo.
+The main districts affected were Golaghat, Jorhat, Majuli, Sivasagar and Charaideo.  
+Sivasagar is presented here.
 
 ## Temporal Range
 The floods started on July 19, 2026 and reached its peak on 27-28 July.  
-Sentinel - 1 has data for two dates in that range. July 27 was chosen as it corresponds to the peak flooding period.
-
-## Link to Google Earth Engine Code/App
-Code: https://code.earthengine.google.com/e3abed66d0d200ffff640d3569b81f83
+Sentinel - 1 has data for two dates in that range. July 27 was chosen as it corresponds to the peak flooding period.  
+Dry Season in Assam is from December to February. This season reveals the area of actual water bodies rather than the boundaries being extended due to floods.
+A Map snapshot from dry season (December 30, 2025) has been chosen as a reference/base map for water bodies.
 
 ## Output
 Three flood Inundation maps made using the different classification techniques.
