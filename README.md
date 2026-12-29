@@ -11,16 +11,18 @@ To classify open floodwater area.
 1. Sentinel - 1 GRD imagery
 2. Indian Administrative borders shapefile for Assam
 
-## Area Selection
-Recent flash flood events of India were considered.  
-Most prominent and recent one was the Assam Flash floods, along the Brahmaputra river basin, of 2026. It also had extensive post-flood study done by ISRO and also the Assam University, which would be valuable in understanding the event. Hence, this event was chosen.  
-The main districts affected were Golaghat, Jorhat, Majuli, Sivasagar and Charaideo.  
-Sivasagar is presented here.
+## Geographical Area
+- Recent flash flood events of India were considered.  
+- Most prominent and recent one was the Assam Flash floods of 2026, along the Brahmaputra river basin. It also had extensive post-flood study done by ISRO and also the Assam University, which would be valuable in understanding the event better. Hence, this event was chosen.  
+- The main districts affected were Golaghat, Jorhat, Majuli, Sivasagar and Charaideo.  
+- Open floodwater classification is considered as it is widely suggested as a good starting point.
+- These regions are particularly better for such a classification as the affected regions are mostly rural settlements and agricultural regions. Hence, the issue of tall tree canopy and dense vegetation affecting the classification is fairly eliminated in this particular scenario.
+- Results from Sivasagar (Sibsagar) district are presented here.
 
 ## Temporal Range
 The floods started on July 19, 2026 and reached its peak on 27-28 July.  
 Sentinel - 1 has data for two dates in that range. July 27 was chosen as it corresponds to the peak flooding period.  
-Dry Season in Assam is from December to February. This season reveals the area of actual water bodies rather than the boundaries being extended due to floods.
+Dry Season in Assam is from December to February. This season reveals the area of actual water bodies rather than the boundaries being extended due to floods.  
 A Map snapshot from dry season (January 11, 2026) has been chosen as a reference/base map for water bodies.
 
 ## Output
