@@ -2,7 +2,7 @@
 To classify open floodwater area.
 
 ## Methodology
-1. Synthetic Aperture Radar (SAR) imagery collected from Sentinel - 1 GRD
+1. Synthetic Aperture Radar (SAR) imagery collected from Sentinel - 1 Ground Range Detected (GRD)
 2. Speckle filtering performed using Lee filter
 3. Flood area classified using Simple thresholding and Otsu thresholding
 4. Computation of flooded area
