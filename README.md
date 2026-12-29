@@ -16,7 +16,7 @@ To classify open floodwater area.
 - Most prominent and recent one was the Assam Flash floods of 2026, along the Brahmaputra river basin. It also had extensive post-flood study done by ISRO and also the Assam University, which would be valuable in understanding the event better. Hence, this event was chosen.  
 - The main districts affected were Golaghat, Jorhat, Majuli, Sivasagar and Charaideo.  
 - Open floodwater classification is considered as it is widely suggested as a good starting point.
-- These regions are particularly better for such a classification as the affected regions are mostly rural settlements and agricultural regions. Hence, the issue of tall tree canopy and dense vegetation affecting the classification is fairly eliminated in this particular scenario.
+- These regions are particularly better for such a classification as they are mostly rural settlements and agricultural land. Hence, the issue of tall tree canopy and dense vegetation affecting the classification is fairly eliminated in this particular scenario.
 - Results from Sivasagar (Sibsagar) district are presented here.
 
 ## Temporal Range
@@ -26,7 +26,8 @@ Dry Season in Assam is from December to February. This season reveals the area o
 A Map snapshot from dry season (January 11, 2026) has been chosen as a reference/base map for water bodies.
 
 ## Output
-Three flood Inundation maps made using the different classification techniques.
+Three flood Inundation maps made using the different classification techniques.  
+Flooded area calculation in hectares.
 
 ## Personal Inferences from this project
 1. SAR imagery is used because <>
@@ -34,8 +35,8 @@ Three flood Inundation maps made using the different classification techniques.
 3. <>
 
 ## Future Direction
-1. Plan to include Fuzzy C-Means method and comparing the performances.
-2. Current understanding on Fuzzy C-Means: 
+Plan to include Fuzzy C-Means method and comparing the performances.  
+Current understanding on Fuzzy C-Means: 
 
 ## Based on
 Methodology selected is based on the remote sensing methodology section of the study titled "A critical review of flood risk assessment in Kerala Post-2018: Methodological approaches, gaps, and future directions" by Amrie Singh, Vijay Sreeparvathy, Sengupta Debdut, Maria Pregnolato, Nigel Wright, Journal of Hydrology: Regional Studies, Volume 58, 2025, 102262, ISSN 2214-5818, https://doi.org/10.1016/j.ejrh.2025.102262.
