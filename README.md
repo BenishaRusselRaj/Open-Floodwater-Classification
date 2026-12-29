@@ -30,15 +30,19 @@ Three flood Inundation maps made using the different classification techniques.
 Flooded area calculation in hectares.
 
 ## Personal Inferences from this project
-1. Sentinel - 1 imagery is generally used because it is more convenient to access via Google Earth Engine
-2. Optical imagery is limited due to the presence of clouds
-4. The bands 'VV' (transmit vertical; receive vertical) and 'VH' (transmit vertical; receive horizontal) are generally used. To classify open floodwater in a region with less dense vegetation and tall buildings like the one selected, VV is sufficient
-5. 'VV' and 'VH' are basically backscatter waves. VV shows surface scattering (relatively flat surfaces like water, ice) and VH shows volume scattering (vegetation, forests, etc.)
-6. 
+1. Sentinel - 1 imagery ('VV and 'VH' bands) is generally used because it is more convenient to access via Google Earth Engine.
+2. Optical imagery is limited due to the presence of clouds.
+4. The bands 'VV' (transmit vertical; receive vertical) and 'VH' (transmit vertical; receive horizontal) are basically backscatter waves. To classify open floodwater in a region with less dense vegetation and tall buildings like the one selected, VV is sufficient.
+5. VV shows surface scattering (relatively flat surfaces like water, ice) and VH shows volume scattering (vegetation, forests, etc.).
+6. GEE generally handles converting the raw intensity values of each pixel to dB values, which are basically log of those values, to get a smaller range of values to work with.
+7. Speckle filtering is used to reduce noise that is inherent to SAR imagery, generally due to wave interference.
+8. In simple thresholding, we provide a hard-coded threshold value, which is used to classify land and water.
+9. In Otsu Thresholding, the histogram of all pixel values is plotted. We get two peaks: dark one for water and a bright one for land. Then we draw a boundary between the two peaks and classify the image based on its value relative to the boundary/threshold that we got.
 
 ## Future Direction
 Plan to include Fuzzy C-Means method and comparing the performances.  
-Current understanding on Fuzzy C-Means: 
+Fuzzy method is an unsupervised technique, meaning that you do not need labelled data to begin classification.  
+Fuzzy method is better because it does not have clear, single boundary to classify the image into land or water. It accounts for misclassification of pixels due to scatter and reflection caused by terrain. So, instead of a clear yes/no, this method will return degrees/possibilities of belonging to one group or another.
 
 ## Based on
 Methodology selected is based on the remote sensing methodology section of the study titled "A critical review of flood risk assessment in Kerala Post-2018: Methodological approaches, gaps, and future directions" by Amrie Singh, Vijay Sreeparvathy, Sengupta Debdut, Maria Pregnolato, Nigel Wright, Journal of Hydrology: Regional Studies, Volume 58, 2025, 102262, ISSN 2214-5818, https://doi.org/10.1016/j.ejrh.2025.102262.
