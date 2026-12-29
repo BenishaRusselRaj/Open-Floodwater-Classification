@@ -21,7 +21,7 @@ Sivasagar is presented here.
 The floods started on July 19, 2026 and reached its peak on 27-28 July.  
 Sentinel - 1 has data for two dates in that range. July 27 was chosen as it corresponds to the peak flooding period.  
 Dry Season in Assam is from December to February. This season reveals the area of actual water bodies rather than the boundaries being extended due to floods.
-A Map snapshot from dry season (December 30, 2025) has been chosen as a reference/base map for water bodies.
+A Map snapshot from dry season (January 11, 2026) has been chosen as a reference/base map for water bodies.
 
 ## Output
 Three flood Inundation maps made using the different classification techniques.
