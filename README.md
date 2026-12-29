@@ -30,9 +30,11 @@ Three flood Inundation maps made using the different classification techniques.
 Flooded area calculation in hectares.
 
 ## Personal Inferences from this project
-1. SAR imagery is used because <>
-2. The bands 'VV' and 'VH' are generally used interchangeably in all classification methods. Otsu thresholding uses 'VV'band. (?)
-3. <>
+1. Sentinel - 1 imagery is generally used because it is more convenient to access via Google Earth Engine
+2. Optical imagery is limited due to the presence of clouds
+4. The bands 'VV' (transmit vertical; receive vertical) and 'VH' (transmit vertical; receive horizontal) are generally used. To classify open floodwater in a region with less dense vegetation and tall buildings like the one selected, VV is sufficient
+5. 'VV' and 'VH' are basically backscatter waves. VV shows surface scattering (relatively flat surfaces like water, ice) and VH shows volume scattering (vegetation, forests, etc.)
+6. 
 
 ## Future Direction
 Plan to include Fuzzy C-Means method and comparing the performances.  
